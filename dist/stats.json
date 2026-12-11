@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-10T13:10:04.756892+00:00",
-  "block_rules": 164964,
-  "whitelist_rules": 1632,
+  "updated_at": "2026-12-11T13:49:48.886517+00:00",
+  "block_rules": 165363,
+  "whitelist_rules": 1633,
   "hosts_rules": 117,
   "block_sources": [
     {
       "name": "EasyList",
       "status": "ok",
-      "rules_count": 53477
+      "rules_count": 53849
     },
     {
       "name": "EasyList China",
       "status": "ok",
-      "rules_count": 6047
+      "rules_count": 6053
     },
     {
       "name": "anti-AD",
       "status": "ok",
-      "rules_count": 101816
+      "rules_count": 102892
     },
     {
       "name": "EasyPrivacy",
       "status": "ok",
-      "rules_count": 47687
+      "rules_count": 47691
     },
     {
       "name": "uBlock Ads",
@@ -37,7 +37,7 @@
     {
       "name": "urlhaus 恶意软件",
       "status": "ok",
-      "rules_count": 2222
+      "rules_count": 2229
     },
     {
       "name": "GOODBYEADS DNS",
