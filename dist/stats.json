@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-26T04:43:35.422993+00:00",
-  "block_rules": 130352,
-  "whitelist_rules": 1633,
+  "updated_at": "2026-12-27T04:30:07.589504+00:00",
+  "block_rules": 130737,
+  "whitelist_rules": 1632,
   "hosts_rules": 117,
   "block_sources": [
     {
       "name": "EasyList",
       "status": "ok",
-      "rules_count": 56332
+      "rules_count": 56701
     },
     {
       "name": "EasyList China",
       "status": "ok",
-      "rules_count": 5812
+      "rules_count": 5822
     },
     {
       "name": "anti-AD",
@@ -22,12 +22,12 @@
     {
       "name": "EasyPrivacy",
       "status": "ok",
-      "rules_count": 47838
+      "rules_count": 47848
     },
     {
       "name": "uBlock Ads",
       "status": "ok",
-      "rules_count": 1079
+      "rules_count": 1078
     },
     {
       "name": "uBlock Privacy",
